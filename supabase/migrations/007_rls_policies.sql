@@ -1,0 +1,3 @@
+-- FILE: supabase/migrations/007_rls_policies.sql
+-- Consolidated grant-only file: RLS policies already exist per-table.
+-- Nothing to add here today; kept for the migration ladder to stay stable.

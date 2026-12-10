@@ -1,0 +1,7 @@
+<!-- FILE: modules/sms-bridge/android/src/main/res/xml/backup_rules.xml -->
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+  <exclude domain="database" path="foursim.db" />
+  <exclude domain="sharedpref" path="foursim_secure.xml" />
+  <exclude domain="sharedpref" path="foursim_session.xml" />
+</full-backup-content>

@@ -1,0 +1,41 @@
+// FILE: modules/sms-bridge/android/build.gradle
+apply plugin: 'com.android.library'
+apply plugin: 'kotlin-android'
+apply plugin: 'expo-module-gradle-plugin'
+
+group = 'com.foursim.sms'
+version = '1.0.0'
+
+android {
+  namespace "com.foursim.sms"
+
+  defaultConfig {
+    minSdkVersion 24
+    targetSdkVersion 34
+    compileSdkVersion 34
+  }
+
+  compileOptions {
+    sourceCompatibility JavaVersion.VERSION_17
+    targetCompatibility JavaVersion.VERSION_17
+  }
+
+  kotlinOptions {
+    jvmTarget = '17'
+  }
+
+  buildFeatures {
+    buildConfig true
+  }
+}
+
+dependencies {
+  implementation project(':expo-modules-core')
+  implementation "org.jetbrains.kotlin:kotlin-stdlib:1.9.24"
+  implementation "androidx.work:work-runtime-ktx:2.9.0"
+  implementation "androidx.security:security-crypto:1.1.0-alpha06"
+  implementation "net.zetetic:android-database-sqlcipher:4.5.4"
+  implementation "androidx.sqlite:sqlite-ktx:2.4.0"
+  implementation "com.google.crypto.tink:tink-android:1.13.0"
+  implementation "com.squareup.okhttp3:okhttp:4.12.0"
+}

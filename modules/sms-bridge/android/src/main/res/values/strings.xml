@@ -1,0 +1,8 @@
+<!-- FILE: modules/sms-bridge/android/src/main/res/values/strings.xml -->
+<resources>
+  <string name="app_name">FourSIM Monitor</string>
+  <string name="sms_channel_name">Incoming SMS</string>
+  <string name="sms_channel_description">Notifications for messages received on your SIMs</string>
+  <string name="sync_channel_name">Synchronisation</string>
+  <string name="sync_channel_description">Background sync between your phones</string>
+</resources>

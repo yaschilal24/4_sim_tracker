@@ -1,0 +1,7 @@
+
+{
+  "platforms": ["android"],
+  "android": {
+    "modules": ["com.foursim.sms.SmsBridgeModule"]
+  }
+}
